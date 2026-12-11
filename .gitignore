@@ -11,3 +11,5 @@ venv/
 .venv/
 .DS_Store
 Thumbs.db
+backend/uploads/*
+!backend/uploads/.gitkeep
